@@ -1,0 +1,26 @@
+# === 本地原始材料與抽取區（整包隔離，絕不公開） ===
+_source_materials/
+_source_materials*
+
+# === 額外防呆：任何位置的電子書、壓縮檔與本地工作輸出 ===
+*.epub
+*.acsm
+*.pdf
+*.mobi
+*.azw3
+*.zip
+*.7z
+*.rar
+*.tar.gz
+work/
+output/
+
+# === 本地環境與快取 ===
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

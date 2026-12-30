@@ -1,0 +1,59 @@
+# 第二批：台灣繁中圈爭議／分歧詞彙排行表（候選 2–3 譯名）
+# candidates 依台灣繁中圈大致熟悉度／使用比例由高到低排序
+
+meta:
+  batch: "02_disputed_ranked"
+  locale: "zh-TW"
+  max_candidates: 3
+  policy: "../docs/COPYRIGHT_POLICY.md"
+
+disputed:
+  peoples_and_creatures:
+    - { en: "Orc", candidates: ["半獸人", "奧克", "歐克"] }
+    - { en: "Uruk-hai", candidates: ["強獸人", "烏魯克族"] }
+    - { en: "Ent", candidates: ["樹人", "恩特"] }
+    - { en: "Troll", candidates: ["食人妖", "巨魔", "山妖"] }
+    - { en: "Goblin", candidates: ["哥布林", "妖鬼", "半獸人"] }
+    - { en: "Barrow-wights", candidates: ["古塚屍妖", "古墓屍靈", "塚丘亡靈"] }
+    - { en: "Fell Beast", candidates: ["墮落獸", "凶獸"] }
+    - { en: "Oliphaunt", candidates: ["猛瑪象", "毛象", "奧利芬"] }
+    - { en: "Huorns", candidates: ["胡恩", "野樹人"] }
+    - { en: "Woses", candidates: ["野人", "沃斯人"] }
+
+  characters_and_surnames:
+    - { en: "Strider", candidates: ["神行客", "大步佬"] }
+    - { en: "Wormtongue", candidates: ["巧言", "蛇舌"] }
+    - { en: "Shadowfax", candidates: ["影疾", "捷影"] }
+    - { en: "Baggins", candidates: ["巴金斯", "袋金斯"] }
+    - { en: "Brandybuck", candidates: ["烈酒鹿", "布蘭迪巴克", "白蘭地鹿"] }
+    - { en: "Sackville-Baggins", candidates: ["塞克維爾-巴金斯", "袋宅-巴金斯"] }
+    - { en: "Butterbur", candidates: ["奶油伯", "巴特伯"] }
+    - { en: "Farmer Maggot", candidates: ["馬嘎老爹", "馬戈特農夫"] }
+    - { en: "Quickbeam", candidates: ["急枝", "快樑"] }
+    - { en: "Shirriffs", candidates: ["夏爾巡警", "警長"] }
+    - { en: "Thain", candidates: ["族長", "領主", "塞恩"] }
+
+  places:
+    - { en: "Rivendell", candidates: ["瑞文戴爾", "裂谷", "幽谷"] }
+    - { en: "Weathertop", candidates: ["風雲頂", "風雨頂"] }
+    - { en: "Brandywine", candidates: ["烈酒河", "白蘭地河"] }
+    - { en: "Buckland", candidates: ["雄鹿地", "巴克蘭"] }
+    - { en: "Barrow-downs", candidates: ["古塚崗", "古墓崗"] }
+    - { en: "Bywater", candidates: ["臨水村", "傍水鎮"] }
+    - { en: "Michel Delving", candidates: ["邁克爾窟", "大窟鎮"] }
+    - { en: "Crickhollow", candidates: ["溪谷窪", "克里克窪"] }
+    - { en: "Bucklebury", candidates: ["雄鹿堡", "巴克爾伯里"] }
+    - { en: "Withywindle", candidates: ["柳條河", "柳風河"] }
+    - { en: "Old Forest", candidates: ["老林", "古老森林"] }
+    - { en: "Entwash", candidates: ["恩特河", "樹人河"] }
+    - { en: "Wilderland", candidates: ["荒野之地", "大荒原"] }
+    - { en: "Dunharrow", candidates: ["登哈洛", "山丘堡"] }
+    - { en: "Westfold", candidates: ["西谷", "西折地"] }
+    - { en: "Dimrill Dale", candidates: ["幽暗溪谷", "暗溪谷"] }
+    - { en: "Gap of Rohan", candidates: ["洛汗缺口", "洛汗隘口"] }
+
+  artifacts_and_terms:
+    - { en: "Glamdring", candidates: ["敵擊劍", "格蘭瑞"] }
+    - { en: "Athelas", candidates: ["阿夕拉斯（王箔草）", "王葉草"] }
+    - { en: "Pipe-weed", candidates: ["菸草", "煙葉"] }
+    - { en: "Riddermark", candidates: ["驃騎國", "馬克"] }
